@@ -1,10 +1,10 @@
 import React from "react";
 
-function weatherDisplay(){
+function weatherDisplay(props){
   return(
     <div>
-      <p>{prop.temperature}</p>
-      <p>{prop.conditions}</p>
+      <p>{props.temperature}</p>
+      <p>{props.conditions}</p>
     </div>
   );
 }
