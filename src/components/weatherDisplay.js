@@ -1,6 +1,6 @@
 import React from "react";
 
-function weatherDisplay(props){
+function WeatherDisplay(props){
   return(
     <div>
       <p>{props.temperature}</p>
