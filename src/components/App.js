@@ -1,13 +1,13 @@
 import {useState} from "react";
 import React from "react";
 import './../styles/App.css';
-import './weatherDisplay.js' ;
+import WeatherDisplay from './WeatherDisplay.js' ;
 
 const App = () => {
   const [temperature , setTemperature] = useState(25);
   const [conditions , setConditions] = useState("Sunny");
   return (
-    <weatherDisplay
+    <WeatherDisplay
       temperature = {temperature}
       conditions = {conditions}
     >
